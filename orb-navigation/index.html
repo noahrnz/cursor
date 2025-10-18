@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Orb Navigation — Experimental Light</title>
+  <meta name="description" content="Drag the luminous orb into a portal to explore pages." />
+  <meta name="theme-color" content="#f8fafc" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/favicon.svg" as="image" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-light">
+  <a href="#content" class="skip-link">Skip to content</a>
+
+  <header class="topbar" aria-label="Primary">
+    <div class="brand">Orb Navigation</div>
+    <nav class="text-nav" aria-label="Fallback navigation">
+      <ul>
+        <li><a href="pages/about.html">About</a></li>
+        <li><a href="pages/work.html">Work</a></li>
+        <li><a href="pages/blog.html">Blog</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content">
+    <section class="stage" id="stage" aria-label="Orb navigation playground" aria-describedby="instructions">
+      <div class="portal portal--about" id="portal-about" data-page="about">
+        <a href="pages/about.html" class="portal__label">About</a>
+      </div>
+      <div class="portal portal--work" id="portal-work" data-page="work">
+        <a href="pages/work.html" class="portal__label">Work</a>
+      </div>
+      <div class="portal portal--blog" id="portal-blog" data-page="blog">
+        <a href="pages/blog.html" class="portal__label">Blog</a>
+      </div>
+      <div class="portal portal--contact" id="portal-contact" data-page="contact">
+        <a href="pages/contact.html" class="portal__label">Contact</a>
+      </div>
+
+      <button id="orb" class="orb" aria-label="Drag me into a portal" aria-describedby="instructions" tabindex="0"></button>
+
+      <p id="instructions" class="instructions">
+        Drag the orb into a portal to open a page. Tip: use arrow keys to move, Enter to open, or press 1–4 to jump.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built for fun — light mode only.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
